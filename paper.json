@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24411971",
     "current_version": 2,
     "doi": "10.5281/zenodo.24411972",
+    "kind": "note",
     "lean_source": {
       "revision": "ea30c256f9857dcf2582db122a9570836d8a5f18",
       "url": "https://github.com/the-omega-institute/trureturing/blob/ea30c256f9857dcf2582db122a9570836d8a5f18/D5/S1/Words/Complexity/SahasrabudheEvenAdditiveComplexityMorphism.lean"
@@ -55,10 +56,12 @@
     "title": "Parity in Sahasrabudhe's additive-complexity question: extending Banero's morphism criterion",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-25T14:47:15.787115797Z",
         "revision": "2",
-        "version": 2
+        "version": 2,
+        "version_label": null
       }
     ],
     "work": "sahas2015-even-additive-complexity-morphisms"
